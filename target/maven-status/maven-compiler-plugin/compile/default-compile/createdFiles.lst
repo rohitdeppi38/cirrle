@@ -1,0 +1,11 @@
+com/nammacircle/exception/DuplicateReferralException.class
+com/nammacircle/service/ReferralService.class
+com/nammacircle/model/Referral.class
+com/nammacircle/repository/ReferralRepository.class
+com/nammacircle/controller/ReferralController.class
+com/nammacircle/Application.class
+com/nammacircle/model/Company.class
+com/nammacircle/repository/CandidateRepository.class
+com/nammacircle/repository/CompanyRepository.class
+com/nammacircle/model/Candidate.class
+com/nammacircle/exception/GlobalExceptionHandler.class
